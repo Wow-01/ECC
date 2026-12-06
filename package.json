@@ -610,7 +610,8 @@
     "node": ">=18"
   },
   "overrides": {
-    "cross-spawn": "7.1.0",
+    "cross-spawn": "7.1.1",
+    "ws": "8.23.0",
     "fast-uri": "3.1.9",
     "markdown-it": "14.3.3",
     "js-yaml": "5.5.0",
@@ -619,11 +620,12 @@
     "katex": "0.18.2",
     "smol-toml": "1.9.1",
     "zod": "4.6.7",
-    "glob": "14.0.3",
-    "minimatch": "11.0.2"
+    "glob": "14.0.6",
+    "minimatch": "11.0.10"
   },
   "resolutions": {
-    "cross-spawn": "7.1.0",
+    "cross-spawn": "7.1.1",
+    "ws": "8.23.0",
     "fast-uri": "3.1.9",
     "markdown-it": "14.3.3",
     "js-yaml": "5.5.0",
@@ -632,8 +634,8 @@
     "katex": "0.18.2",
     "smol-toml": "1.9.1",
     "zod": "4.6.7",
-    "glob": "14.0.3",
-    "minimatch": "11.0.2"
+    "glob": "14.0.6",
+    "minimatch": "11.0.10"
   },
   "packageManager": "yarn@4.9.2+sha512.1fc009bc09d13cfd0e19efa44cbfc2b9cf6ca61482725eb35bbc5e257e093ebf4130db6dfe15d604ff4b79efd8e1e8e99b25fa7d0a6197c9f9826358d4d65c3c"
 }
