@@ -610,6 +610,7 @@
     "node": ">=18"
   },
   "overrides": {
+    "cross-spawn": "7.1.0",
     "fast-uri": "3.1.9",
     "markdown-it": "14.3.3",
     "js-yaml": "5.5.0",
@@ -622,6 +623,7 @@
     "minimatch": "11.0.2"
   },
   "resolutions": {
+    "cross-spawn": "7.1.0",
     "fast-uri": "3.1.9",
     "markdown-it": "14.3.3",
     "js-yaml": "5.5.0",
